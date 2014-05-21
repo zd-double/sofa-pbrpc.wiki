@@ -1,6 +1,6 @@
 **欢迎来到sofa-pbrpc的中文Wiki页面！**
 
-**sofa-pbrpc**(SOFA Protobuf-Based RPC)是使用Boost::Asio实现的基于Google Protocol Buffers RPC框架的网络通信库。
+**sofa-pbrpc**(sofa protobuf-based rpc)是使用Boost::Asio实现的基于Google Protocol Buffers RPC框架的网络通信库，在百度公司各部门得到广泛使用。
 
 ### 目标
 * 轻量
