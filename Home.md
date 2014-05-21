@@ -1,6 +1,6 @@
 **欢迎来到sofa-pbrpc的中文Wiki页面！**
 
-**sofa-pbrpc**（SOFA Protobuf-Based RPC）是百度PS部门离线架构团队SOFA（Service Oriented Flyweight Architecture）服务化架构项目的子项目，使用Boost::Asio实现了一个基于Google Protocol Buffers RPC框架的网络通信库。
+**sofa-pbrpc**(SOFA Protobuf-Based RPC)是使用Boost::Asio实现的基于Google Protocol Buffers RPC框架的网络通信库。
 
 ### 目标
 * 轻量
