@@ -22,10 +22,10 @@ sofa-pbrpc（SOFA Protobuf-Based RPC）是百度PS部门离线架构团队SOFA�
 * 支持Mock测试
 
 ### 快速使用
-参考：https://github.com/BaiduPS/sofa-pbrpc/wiki/快速使用
+参见 https://github.com/BaiduPS/sofa-pbrpc/wiki/快速使用
 
 ### 高级使用
-参考：https://github.com/BaiduPS/sofa-pbrpc/wiki/%E9%AB%98%E7%BA%A7%E4%BD%BF%E7%94%A8
+参见 https://github.com/BaiduPS/sofa-pbrpc/wiki/高级使用
 
 ### 支持
 qinzuoyan01@baidu.com (Qin Zuoyan, qinzuoyan@gmail.com)
