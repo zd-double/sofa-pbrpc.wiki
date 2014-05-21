@@ -30,5 +30,8 @@
 ### 高级使用
 参见 https://github.com/BaiduPS/sofa-pbrpc/wiki/高级使用
 
+### 性能
+参见 https://github.com/BaiduPS/sofa-pbrpc/wiki/性能
+
 ### 支持
 qinzuoyan01@baidu.com (Qin Zuoyan, qinzuoyan@gmail.com)
