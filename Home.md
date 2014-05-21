@@ -21,6 +21,9 @@ sofa-pbrpc（SOFA Protobuf-Based RPC）是百度PS部门离线架构团队SOFA�
 * 空闲连接自动关闭，及时释放资源
 * 支持Mock测试
 
+### 构建
+参见 https://github.com/BaiduPS/sofa-pbrpc/wiki/构建指引
+
 ### 快速使用
 参见 https://github.com/BaiduPS/sofa-pbrpc/wiki/快速使用
 
