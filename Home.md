@@ -34,4 +34,4 @@
 参见 https://github.com/BaiduPS/sofa-pbrpc/wiki/性能
 
 ### 支持
-qinzuoyan01@baidu.com (Qin Zuoyan, qinzuoyan@gmail.com)
+openps@baidu.com(百度网页搜索部开源团队)
