@@ -21,7 +21,7 @@
 * 空闲连接自动关闭，及时释放资源
 * 支持Mock测试
 
-![image](https://github.com/BaiduPS/sofa-pbrpc/blob/master/image/sofa-pbrpc-feature.jpg)
+![sofa-pbrpc-feature](https://raw.githubusercontent.com/BaiduPS/sofa-pbrpc/master/image/sofa-pbrpc-feature.jpg)
 
 ### 构建
 参见 https://github.com/BaiduPS/sofa-pbrpc/wiki/构建指引
