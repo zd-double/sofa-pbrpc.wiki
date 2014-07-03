@@ -20,6 +20,7 @@
 * 远程地址相同的Client Stub共享一个连接通道，节省资源
 * 空闲连接自动关闭，及时释放资源
 * 支持Mock测试
+* 支持多Server负载均衡与容错
 
 ![sofa-pbrpc-feature](https://raw.githubusercontent.com/BaiduPS/sofa-pbrpc/master/image/sofa-pbrpc-feature.jpg)
 
