@@ -21,6 +21,9 @@
 * 空闲连接自动关闭，及时释放资源
 * 支持Mock测试
 * 支持多Server负载均衡与容错
+* 原生支持HTTP协议访问
+* 提供内建的Web监控页面
+* 提供Python客户端库
 
 ![sofa-pbrpc-feature](https://raw.githubusercontent.com/BaiduPS/sofa-pbrpc/master/image/sofa-pbrpc-feature.jpg)
 
