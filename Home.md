@@ -36,6 +36,9 @@
 ### 高级使用
 参见 https://github.com/BaiduPS/sofa-pbrpc/wiki/高级使用
 
+### Python客户端
+参见 https://github.com/BaiduPS/sofa-pbrpc/wiki/Python客户端
+
 ### RPC协议
 参见 https://github.com/BaiduPS/sofa-pbrpc/wiki/RPC协议
 
