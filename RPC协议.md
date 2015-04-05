@@ -20,7 +20,7 @@ struct RpcMessageHeader {
     };                    // 4 bytes
     int32   meta_size;    // 4 bytes
     int64   data_size;    // 8 bytes
-    int64   message_size; // 8 bytes: message_size = meta_size + data_size, for check
+    int64   message_size; // 8 bytes: message_size = meta_size + data_size
 };</code></pre>
 **空间大小**：共24字节。
 **序列化方式**：struct直接拷贝，小端方式。
