@@ -24,10 +24,10 @@
 * controller.ErrorText()返回错误信息
 
 ### 安装
-参见 [https://github.com/BaiduPS/sofa-pbrpc/blob/master/python]
+参见 https://github.com/BaiduPS/sofa-pbrpc/blob/master/python
 
 ### 使用
-参见 [使用文档](https://github.com/BaiduPS/sofa-pbrpc/blob/master/python/sample)
+参见 https://github.com/BaiduPS/sofa-pbrpc/blob/master/python/sample
 
 使用样例：
 <pre><code>from sofa.pbrpc import client
