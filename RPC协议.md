@@ -12,12 +12,15 @@
 
 ### 消息头
 消息头是一个固定的结构体，参考源文件[sofa/pbrpc/rpc_message_header.h](https://github.com/BaiduPS/sofa-pbrpc/blob/master/src/sofa/pbrpc/rpc_message_header.h)，定义如下：
-<pre><code>struct RpcMessageHeader 
-{
-    char      magic_str[4]; // 4 bytes
-    uint32_t  message_size; // 4 bytes, not including this header, max 4GB. 
-    uint64_t  sequence_id;  // 8 bytes
-    uint64_t  user_word;    // 8 bytes, provide to user.
+<pre><code>// total 24 bytes
+struct RpcMessageHeader {
+    union {
+        char    magic_str[4];
+        uint32  magic_str_value;
+    };                    // 4 bytes
+    int32   meta_size;    // 4 bytes
+    int64   data_size;    // 8 bytes
+    int64   message_size; // 8 bytes: message_size = meta_size + data_size, for check
 };</code></pre>
 **空间大小**：共24字节。
 **序列化方式**：struct直接拷贝，小端方式。
