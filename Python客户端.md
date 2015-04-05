@@ -6,12 +6,17 @@
 ### 特性
 当前支持的特性：
 * 支持同步调用
-* 支持超时
+* 支持超时控制
+
+关键类：
+* sofa.pbrpc.client.Channel
+* sofa.pbrpc.client.Controller
+* sofa.pbrpc.client.Error
+* sofa.pbrpc.client.TimeoutError (该异常为sofa.pbrpc.client.Error的子类)
 
 如果调用过程出现错误，则会抛出异常，异常类型包括：
-* 超时，抛出sofa.pbrpc.client.TimeoutError异常
-* 网络错误，抛出sofa.pbrpc.client.Error异常
-* 其他错误，譬如message数据序列化出错，抛出相应的Exception子类
+* 超时，抛出sofa.pbrpc.client.TimeoutError
+* 其他错误，抛出sofa.pbrpc.client.Error或者其他Exception子类
 
 如果远程server端通过controller.SetFailed()设置了调用失败，则在client端：
 * 调用本身返回None
@@ -23,12 +28,6 @@
 
 ### 使用
 参见 [使用文档](https://github.com/BaiduPS/sofa-pbrpc/blob/master/python/sample)
-
-关键类：
-* sofa.pbrpc.client.Channel
-* sofa.pbrpc.client.Controller
-* sofa.pbrpc.client.Error
-* sofa.pbrpc.client.TimeoutError
 
 使用样例：
 <pre><code>from sofa.pbrpc import client
