@@ -18,7 +18,7 @@
 * 超时，抛出sofa.pbrpc.client.TimeoutError
 * 其他错误，抛出sofa.pbrpc.client.Error或者其他Exception子类
 
-如果远程server端通过controller.SetFailed()设置了调用失败，则在client端：
+如果远程server端通过controller.SetFailed(reason)设置了调用失败，则在client端：
 * 调用本身返回None
 * controller.Failed()返回True
 * controller.ErrorText()返回错误信息
