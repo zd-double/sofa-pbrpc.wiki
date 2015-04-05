@@ -28,6 +28,7 @@ struct RpcMessageHeader {
 **序列化方式**：struct直接拷贝，小端方式。
 
 **各字段意义**：
+
 | 属性名 | 字节数 | 说明 |
 | :---------: | :--------: | :---------: |
 | magic_str | 4 | 魔术字符串“SOFA” |
@@ -43,6 +44,7 @@ Meta是一个protobuf结构，其定义参见源文件[sofa/pbrpc/rpc_meta.proto
 **序列化方式**：使用protobuf的二进制序列化。
 
 **各字段意义**：
+
 | 属性名 | 字节数 | 说明 |
 | :---------: | :--------: | :---------: |
 | type | enum | 否 | 表明该消息是Request还是Response。 |
@@ -69,4 +71,6 @@ Data是消息中的真正有效数据载体。Protobuf的RPC框架规定了统�
 **序列化方式**：使用protobuf的二进制序列化。
 
 ### 协议扩展
-协议的扩展主要依赖于protobuf的Message的扩展兼容特性。由于RpcMeta是一个protobuf的Message，因此可以根据需要进行扩展。譬如RpcMeta的“compress_type”和“expected_response_compress_type”这两个字段，就是为了支持压缩而后来扩展的。需要注意的是，RpcMeta中新增的字段必须是optional的，否则无法兼容。
+协议的扩展主要依赖于protobuf的Message的扩展兼容特性。由于RpcMeta是一个protobuf的Message，因此可以根据需要进行扩展。需要注意的是，RpcMeta中新增的字段必须是optional的，否则无法兼容。
+
+譬如RpcMeta的“compress_type”和“expected_response_compress_type”这两个字段，就是为了支持压缩而后来扩展的。
