@@ -66,7 +66,7 @@ Data是消息中的真正有效数据载体。Protobuf的RPC框架规定了统�
 }
 </code></pre>
 * 对于Request消息，Data数据是传入参数Message的序列化数据。
-* 对于Response消息，Data数据是传出参数Message的序列化数据。
+* 对于Response消息，Data数据是传出参数Message的序列化数据。如果Response的RpcMeta中failed字段为true，则Data数据为空。
 * 如果使用压缩，则将Message的序列化数据按照特定的压缩格式进行压缩，并在RpcMeta的“compress_type”字段中记录所使用的压缩方式。
 
 **空间大小**：protobuf序列化后的大小，与具体内容相关。
