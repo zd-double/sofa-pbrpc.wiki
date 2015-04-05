@@ -6,7 +6,7 @@
 * 协议扩展
 
 ### 消息整体结构
-* Rpc是Request/Response模式的，即client端发送一个Request消息，server端收到请求并进行处理之后回复一个Response消息。一次请求和对应的回复，构成一次Rpc调用。
+* Rpc是Request/Response模式的，即client端发送一个Request消息，server端收到请求并进行处理，处理完成后回复一个Response消息。一次请求和回复，构成一次完整的Rpc调用。
 * 连接一旦建立以后，便以消息为单位发送数据。一个消息必须完整发送，相邻消息的字节首尾相连，不能有额外数据。
 * 一次Rpc调用的请求和回复必须在一个连接通道（socket）上完成，但Request消息和Response消息的发送顺序不用保持一致，因为在消息中包含有特殊的sequence_id（该id保证连接唯一），可以对属于一个Rpc调用的Request消息和Response消息进行匹配。
 
@@ -22,21 +22,29 @@ struct RpcMessageHeader {
     int64   data_size;    // 8 bytes
     int64   message_size; // 8 bytes: message_size = meta_size + data_size
 };</code></pre>
+
 **空间大小**：共24字节。
+
 **序列化方式**：struct直接拷贝，小端方式。
+
 **各字段意义**：
 | 属性名 | 字节数 | 说明 |
+| :---------: | :--------: | :---------: |
 | magic_str | 4 | 魔术字符串“SOFA” |
 | meta_size | 4 | RpcMeta的数据总长度。RpcMeta是protobuf格式的Message。 |
 | data_size | 8 | Data的数据总长度。Data是protobuf格式的Request Message或者Response Message。 |
 | message_size | 8 | message_size = message_size + data_size。message_size实际为冗余信息，主要用作meta_size和data_size的一致性检查。 |
 
 ### Meta
-Meta是一个protobuf结构，其定义参见源文件[sofa/pbrpc/rpc_meta.proto](https://github.com/BaiduPS/sofa-pbrpc/blob/master/src/sofa/pbrpc/rpc_meta.proto)：
+Meta是一个protobuf结构，其定义参见源文件[sofa/pbrpc/rpc_meta.proto](https://github.com/BaiduPS/sofa-pbrpc/blob/master/src/sofa/pbrpc/rpc_meta.proto)。
+
 **空间大小**：protobuf序列化后的大小，与具体内容相关。
+
 **序列化方式**：使用protobuf的二进制序列化。
+
 **各字段意义**：
 | 属性名 | 字节数 | 说明 |
+| :---------: | :--------: | :---------: |
 | type | enum | 否 | 表明该消息是Request还是Response。 |
 | sequence_id | uint64 | 否 | 消息的序号，用于匹配一次Rpc调用的Request和Response消息。 |
 | method | string | 是 | 仅用于Request消息，记录请求方法的全名，譬如“test.HelloService.GreetMethod”。 |
@@ -55,7 +63,9 @@ Data是消息中的真正有效数据载体。Protobuf的RPC框架规定了统�
 * 对于Request消息，Data数据是传入参数Message的序列化数据。
 * 对于Response消息，Data数据是传出参数Message的序列化数据。
 * 如果使用压缩，则将Message的序列化数据按照特定的压缩格式进行压缩，并在RpcMeta的“compress_type”字段中记录所使用的压缩方式。
+
 **空间大小**：protobuf序列化后的大小，与具体内容相关。
+
 **序列化方式**：使用protobuf的二进制序列化。
 
 ### 协议扩展
