@@ -36,6 +36,9 @@
 ### 高级使用
 参见 https://github.com/BaiduPS/sofa-pbrpc/wiki/高级使用
 
+### RPC协议
+参见 https://github.com/BaiduPS/sofa-pbrpc/wiki/RPC协议
+
 ### 性能
 参见 https://github.com/BaiduPS/sofa-pbrpc/wiki/性能
 
