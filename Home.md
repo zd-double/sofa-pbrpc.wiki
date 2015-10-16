@@ -45,5 +45,13 @@
 ### 性能
 参见 https://github.com/BaiduPS/sofa-pbrpc/wiki/性能
 
+### TODO
+* 支持windows
+* 支持32位系统
+* 优化发送大包时的延迟问题
+* Java客户端
+* 改进构建系统
+* cancel功能支持
+
 ### 支持
 openps@baidu.com(百度网页搜索部开源团队)
