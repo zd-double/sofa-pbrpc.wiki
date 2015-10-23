@@ -48,7 +48,7 @@
 ### TODO
 * 支持windows
 * 支持32位系统
-* 优化发送大包时的延迟问题（已完成，参见 https://github.com/baidu/sofa-pbrpc/pull/32 ）
+* 优化发送大包时的延迟问题（已完成，参见https://github.com/baidu/sofa-pbrpc/pull/32）
 * Java客户端
 * 改进构建系统
 * cancel功能支持
