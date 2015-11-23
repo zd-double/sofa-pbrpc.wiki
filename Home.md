@@ -54,4 +54,4 @@
 * cancel功能支持
 
 ### 支持
-openps@baidu.com(百度网页搜索部开源团队)
+opensearch@baidu.com(百度网页搜索部开源团队)
