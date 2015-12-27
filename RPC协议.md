@@ -37,7 +37,7 @@ struct RpcMessageHeader {
 | magic_str | 4 | 魔术字符串“SOFA” |
 | meta_size | 4 | RpcMeta的数据总长度。RpcMeta是protobuf格式的Message。 |
 | data_size | 8 | Data的数据总长度。Data是protobuf格式的Request Message或者Response Message。 |
-| message_size | 8 | message_size = message_size + data_size。message_size实际为冗余信息，主要用作meta_size和data_size的一致性检查。 |
+| message_size | 8 | message_size = meta_size + data_size。message_size实际为冗余信息，主要用作meta_size和data_size的一致性检查。 |
 
 ### RpcMeta
 RpcMeta是一个protobuf结构，其定义参见源文件[sofa/pbrpc/rpc_meta.proto](https://github.com/BaiduPS/sofa-pbrpc/blob/master/src/sofa/pbrpc/rpc_meta.proto)。
